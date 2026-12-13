@@ -1,0 +1,8 @@
+{
+  "name": "Folio & Branch",
+  "description": "A branching interactive fiction studio with fast AI story continuation, live inventory and character relationship tracking, and illustrated scene cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
